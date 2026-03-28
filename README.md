@@ -74,7 +74,7 @@ Output Layer (10 neurons, Softmax)
 
 1\. Clone Repository
 
-git clone https://github.com/your-username/CNN-MNIST-Project.git
+git clone https://github.com/lawsingh/CNN-MNIST-Project.git
 
 cd CNN-MNIST-Project
 
