@@ -92,9 +92,9 @@ python cnn\_model.py
 
 
 
-Training Accuracy: \~98%
+Training Accuracy: \98%
 
-Test Accuracy: \~98%
+Test Accuracy: \98%
 
 
 
